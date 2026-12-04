@@ -1,0 +1,21 @@
+{% extends "base.html.j2" %}
+{% block title %}Resume · {{ profile.person.name }}{% endblock %}
+{% block content %}
+<h1>Resume</h1>
+<h2>Experience</h2>
+{% for job in profile.experience %}
+<article>
+  <h3>{{ job.role }}, {{ job.company }}</h3>
+  <p class="meta">{{ job.start }} – {{ job.end }}</p>
+  <ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+</article>
+{% endfor %}
+<h2>Education</h2>
+{% for ed in profile.education %}
+<p>{{ ed.degree }}, {{ ed.school }} ({{ ed.year }})</p>
+{% endfor %}
+<h2>Skills</h2>
+{% for group in profile.skills %}
+<p><strong>{{ group.group }}:</strong> {{ group.items | join(", ") }}</p>
+{% endfor %}
+{% endblock %}

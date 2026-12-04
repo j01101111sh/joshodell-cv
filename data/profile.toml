@@ -1,0 +1,47 @@
+# PLACEHOLDER CONTENT: replace with real resume/LinkedIn details.
+
+[person]
+name = "Josh Odell"
+title = "Data Analytics Manager"
+summary = "Placeholder summary: analytics leader who turns messy data into decisions and builds teams that do the same."
+location = "Placeholder City, ST"
+email = "placeholder@example.com"
+linkedin = "https://www.linkedin.com/in/placeholder"
+github = "https://github.com/j01101111sh"
+
+[[experience]]
+company = "Placeholder Company"
+role = "Data Analytics Manager"
+start = "2020"
+end = "Present"
+bullets = [
+    "Placeholder: led a team of N analysts delivering dashboards used by M stakeholders.",
+    "Placeholder: reduced reporting turnaround by X% through automation.",
+]
+
+[[experience]]
+company = "Another Placeholder Co."
+role = "Senior Data Analyst"
+start = "2016"
+end = "2020"
+bullets = [
+    "Placeholder: built forecasting models that improved planning accuracy by X%.",
+]
+
+[[education]]
+school = "Placeholder University"
+degree = "B.S. in Placeholder"
+year = "2012"
+
+[[skills]]
+group = "Languages and tools"
+items = ["Python", "SQL", "pandas", "Plotly"]
+
+[[skills]]
+group = "Leadership"
+items = ["Team building", "Stakeholder management", "Analytics strategy"]
+
+[[projects]]
+slug = "example-dashboard"
+title = "Example Dashboard (placeholder data)"
+summary = "Interactive demo dashboard built from synthetic data. Real projects will replace this."

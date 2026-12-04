@@ -1,0 +1,15 @@
+:root { --fg: #1a1a2e; --muted: #5c6070; --accent: #2a5db0; --bg: #fafafa; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+.site-header, .site-footer { display: flex; justify-content: space-between; padding: 1rem 2rem; max-width: 60rem; margin: 0 auto; }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+nav a { margin-left: 1rem; }
+a { color: var(--accent); }
+main { max-width: 60rem; margin: 0 auto; padding: 1rem 2rem 3rem; }
+.lead { font-size: 1.25rem; color: var(--muted); }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.button { display: inline-block; padding: 0.5rem 1rem; border-radius: 6px; background: var(--accent); color: #fff; text-decoration: none; margin-right: 0.5rem; }
+.button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.card { border: 1px solid #dde; border-radius: 8px; padding: 1rem 1.25rem; background: #fff; margin-bottom: 1rem; }
+.site-footer { color: var(--muted); font-size: 0.9rem; justify-content: center; gap: 0.5rem; }
+@media print { .site-header, .site-footer { display: none; } }

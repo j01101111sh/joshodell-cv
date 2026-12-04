@@ -1,0 +1,12 @@
+{% extends "base.html.j2" %}
+{% block title %}Portfolio · {{ profile.person.name }}{% endblock %}
+{% block content %}
+<h1>Portfolio</h1>
+{% for project in profile.projects %}
+<article class="card">
+  <h3>{{ project.title }}</h3>
+  <p>{{ project.summary }}</p>
+  <p class="meta">Interactive dashboard coming in the next step.</p>
+</article>
+{% endfor %}
+{% endblock %}

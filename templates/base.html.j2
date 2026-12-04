@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ profile.person.name }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ root }}style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ root }}index.html">{{ profile.person.name }}</a>
+    <nav>
+      <a href="{{ root }}resume/">Resume</a>
+      <a href="{{ root }}portfolio/">Portfolio</a>
+    </nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <a href="{{ profile.person.linkedin }}">LinkedIn</a> ·
+    <a href="{{ profile.person.github }}">GitHub</a> ·
+    <a href="mailto:{{ profile.person.email }}">Email</a>
+  </footer>
+</body>
+</html>

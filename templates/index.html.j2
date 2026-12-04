@@ -1,0 +1,10 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<section class="hero">
+  <h1>{{ profile.person.name }}</h1>
+  <p class="lead">{{ profile.person.title }}</p>
+  <p>{{ profile.person.summary }}</p>
+  <p><a class="button" href="{{ root }}resume/">View resume</a>
+     <a class="button secondary" href="{{ root }}portfolio/">See my work</a></p>
+</section>
+{% endblock %}
