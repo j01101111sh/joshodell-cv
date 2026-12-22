@@ -1,45 +1,104 @@
-# PLACEHOLDER CONTENT: replace with real resume/LinkedIn details.
+# Resume content, sourced from Josh's LinkedIn export.
+# Mobile number and personal email are intentionally omitted (public repo).
 
 [person]
-name = "Josh Odell"
-title = "Data Analytics Manager"
-summary = "Placeholder summary: analytics leader who turns messy data into decisions and builds teams that do the same."
-location = "Placeholder City, ST"
-email = "placeholder@example.com"
-linkedin = "https://www.linkedin.com/in/placeholder"
+name = "Joshua Odell"
+title = "Assistant Vice President, Operations Analytics & Insights"
+summary = "Analyst and manager with a diverse skillset. I build analysis that creates insights and drives performance, collaborate across functions, and thrive in fast-paced environments with quick turnarounds."
+location = "Omaha, Nebraska"
+linkedin = "https://www.linkedin.com/in/joshua-t-odell"
 github = "https://github.com/j01101111sh"
 
 [[experience]]
-company = "Placeholder Company"
-role = "Data Analytics Manager"
-start = "2020"
+company = "CardWorks"
+role = "Assistant Vice President, Operations Analytics & Insights"
+start = "April 2024"
 end = "Present"
 bullets = [
-    "Placeholder: led a team of N analysts delivering dashboards used by M stakeholders.",
-    "Placeholder: reduced reporting turnaround by X% through automation.",
+    "Business owner for the full cycle of Contact Center Analytics and Insights deliverables: descriptive, diagnostic, predictive and prescriptive analytics.",
+    "Enable day-to-day management and improvement of omni-channel credit card customer operations.",
+    "Provide diagnostics and impact measurement for strategic initiatives and transformation themes.",
 ]
 
 [[experience]]
-company = "Another Placeholder Co."
-role = "Senior Data Analyst"
-start = "2016"
-end = "2020"
+company = "CardWorks"
+role = "Director, Contact Center Analytics & Insights"
+start = "August 2023"
+end = "April 2024"
+bullets = []
+
+[[experience]]
+company = "Notable"
+role = "Data Analytics Manager"
+start = "July 2022"
+end = "April 2023"
 bullets = [
-    "Placeholder: built forecasting models that improved planning accuracy by X%.",
+    "Point person for data analysis and reporting across the organization, serving executive leadership, external clients, investors and internal operations.",
+    "Created reporting to support new client partnerships and programs.",
+    "Automated reports used by accounting and compliance, saving an estimated 150 hours annually while improving accuracy and auditability.",
+    "Used Agile methods to organize and track the data team's work, and mentored teammates on advanced queries and best practices.",
+    "Worked with platform engineers to improve how data was stored in the database.",
 ]
 
+[[experience]]
+company = "Hyatt Hotels Corporation"
+role = "Data Analytics Manager"
+start = "October 2018"
+end = "July 2022"
+bullets = [
+    "Led a business analytics team covering Tableau, ETL pipelines, SSRS reporting, SQL Server management and ad-hoc reporting.",
+    "Implemented data warehousing for KPI data to simplify, automate and standardize querying across the department.",
+    "Set up Tableau Online from scratch, automating manual tasks and ad-hoc report requests.",
+    "Built a Tableau dashboard that standardized reporting done separately by international managers, saving an estimated 400 hours annually.",
+    "Created a same-day call volume and handle time dashboard, cutting time to insight from 1-2 days to same day.",
+    "Developed a data literacy training program deployed globally to over 100 managers.",
+    "Built a dynamic Tableau prototype of a pilot incentive program showing the effect of changes on individual payouts and total expense.",
+    "Discovered vendor billing errors totaling $500K and worked to negotiate a credit.",
+]
+
+[[experience]]
+company = "Oriental Trading Company, a Berkshire Hathaway company"
+role = "Data Analytics Manager"
+start = "May 2016"
+end = "October 2018"
+bullets = [
+    "Produced financial and performance analysis for senior leadership and led strategic planning for Call Center operations, including vendor selection, structure and budgeting.",
+    "Designed agent and supervisor sales incentive programs that increased sales 15% year over year, reversing a multi-year decline.",
+    "Implemented a chat/email platform change that reduced spend by 12%.",
+    "Contributed to a 60% drop in agent attrition over two years.",
+    "Created a Call Center trends report that helped warehouse and merchandising teams cut costs.",
+]
+
+[[experience]]
+company = "Oriental Trading Company"
+role = "Call Center Team Supervisor"
+start = "December 2014"
+end = "May 2016"
+bullets = [
+    "Supervised and coached the chat and email customer service team.",
+    "Built training materials from scratch for consistent onboarding.",
+    "Revamped canned chat responses, improving efficiency by 10%, and launched overnight chat coverage.",
+]
+
+[[experience]]
+company = "Oriental Trading Company"
+role = "Call Center Chat/Email Specialist"
+start = "April 2009"
+end = "December 2014"
+bullets = []
+
 [[education]]
-school = "Placeholder University"
-degree = "B.S. in Placeholder"
-year = "2012"
+school = "University of Nebraska at Omaha"
+degree = "B.S., Political Science and Islamic Studies"
+year = "2009 - 2014"
 
 [[skills]]
-group = "Languages and tools"
-items = ["Python", "SQL", "pandas", "Plotly"]
+group = "Analytics and tooling"
+items = ["Reporting and analysis", "Data visualization", "Python", "SQL", "Tableau", "ETL pipelines"]
 
 [[skills]]
 group = "Leadership"
-items = ["Team building", "Stakeholder management", "Analytics strategy"]
+items = ["Team leadership", "Mentoring", "Agile", "Cross-functional collaboration", "Incentive program design"]
 
 [[projects]]
 slug = "example-dashboard"

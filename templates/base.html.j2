@@ -17,8 +17,9 @@
   <main>{% block content %}{% endblock %}</main>
   <footer class="site-footer">
     <a href="{{ profile.person.linkedin }}">LinkedIn</a> ·
-    <a href="{{ profile.person.github }}">GitHub</a> ·
-    <a href="mailto:{{ profile.person.email }}">Email</a>
+    <a href="{{ profile.person.github }}">GitHub</a>
+    {%- if profile.person.email %} ·
+    <a href="mailto:{{ profile.person.email }}">Email</a>{% endif %}
   </footer>
 </body>
 </html>

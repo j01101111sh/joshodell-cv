@@ -11,4 +11,4 @@ uv run pytest
 uv run ruff check . && uv run ruff format .
 ```
 
-Edit `data/profile.toml` (currently placeholder content) to change the resume.
+Edit `data/profile.toml` to change the resume.

@@ -7,7 +7,7 @@
 <article>
   <h3>{{ job.role }}, {{ job.company }}</h3>
   <p class="meta">{{ job.start }} – {{ job.end }}</p>
-  <ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+  {% if job.bullets %}<ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
 </article>
 {% endfor %}
 <h2>Education</h2>

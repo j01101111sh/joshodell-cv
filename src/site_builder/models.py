@@ -15,9 +15,9 @@ class Person:
     title: str
     summary: str
     location: str
-    email: str
     linkedin: str
     github: str
+    email: str = ""
 
 
 @dataclass(frozen=True, slots=True)
@@ -73,7 +73,11 @@ def load_profile(path: Path) -> Profile:
     raw = tomllib.loads(path.read_text(encoding="utf-8"))
     return Profile(
         person=Person(
-            **{f: str(raw["person"][f]) for f in Person.__dataclass_fields__}
+            **{
+                f: str(raw["person"][f])
+                for f in Person.__dataclass_fields__
+                if f in raw["person"]
+            }
         ),
         experience=tuple(
             Experience(
